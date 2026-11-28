@@ -7,4 +7,4 @@ resources:
 images:
   - name: youthlink/front
     newName: ghcr.io/inha-youthlink/youthlink-front
-    newTag: 8199783d1afc
+    newTag: 1b0c1b1f9360
